@@ -5,6 +5,7 @@
       <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/A" />
       <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/B" />
       <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/C" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/D" />
     </xs:restriction>
   </xs:simpleType>
 </xs:schema>

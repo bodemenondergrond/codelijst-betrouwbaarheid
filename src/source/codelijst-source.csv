@@ -1,6 +1,9 @@
-uri,dc.identifier,collections,notation,prefLabel,altLabel,broader,broaderTransitive,broadMatch,changeNote,closeMatch,definition,editorialNote,exactMatch,example,hiddenLabel,historyNote,inScheme,mappingRelation,note,related,relatedMatch,scopeNote,semanticRelation,topConceptOf
-conceptscheme:betrouwbaarheid,be.vlaanderen.bodemenondergrond.data.id.conceptscheme.betrouwbaarheid,,,Conceptschema betrouwbaarheid.,,,,,,,Indicatie van betrouwbaarheid.,,,,,,,,,,,,,
-collectie:betrouwbaarheid,be.vlaanderen.bodemenondergrond.data.id.collection.betrouwbaarheid.betrouwbaarheid,,,Collectie van betrouwbaarheid.,,,,,,,,,,,,,conceptscheme:betrouwbaarheid,,,,,,,
-concept:A,be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.A,collectie:betrouwbaarheid,A,goed,,,,,,,,,,,,,conceptscheme:betrouwbaarheid,,,,,,,conceptscheme:betrouwbaarheid
-concept:B,be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.B,collectie:betrouwbaarheid,B,onbekend,,,,,,,,,,,,,conceptscheme:betrouwbaarheid,,,,,,,conceptscheme:betrouwbaarheid
-concept:C,be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.C,collectie:betrouwbaarheid,C,twijfelachtig,,,,,,,,,,,,,conceptscheme:betrouwbaarheid,,,,,,,conceptscheme:betrouwbaarheid
+uri,dc.identifier,notation,prefLabel,altLabel,broader,broaderTransitive,broadMatch,changeNote,closeMatch,definition,editorialNote,exactMatch,example,hiddenLabel,historyNote,inScheme,mappingRelation,note,related,relatedMatch,scopeNote,semanticRelation,topConceptOf
+conceptscheme:betrouwbaarheid,be.vlaanderen.bodemenondergrond.data.id.conceptscheme.betrouwbaarheid,,Conceptschema betrouwbaarheid.,,,,,,,Indicatie van betrouwbaarheid.,,,,,,,,,,,,,
+concept:A,be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.A,A,goed,,,,,,,"'Goed' betekent dat het object na evaluatie betrouwbaar is.",,,,,,conceptscheme:betrouwbaarheid,,,,,,,conceptscheme:betrouwbaarheid
+concept:B,be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.B,B,onbekend,,,,,,,"'Onbekend' betekent dat de betrouwbaarheid van het object niet gekend is.",,,,,,conceptscheme:betrouwbaarheid,,,,,,,conceptscheme:betrouwbaarheid
+concept:C,be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.C,C,twijfelachtig,,,,,,,"'Twijfelachtig' betekent dat er nog enige onzekerheid is met betrekking tot de bruikbaarheid. Het object kan eventueel nog met de voorzichtigheid of interpretatie gebruikt worden.",,,,,,conceptscheme:betrouwbaarheid,,,,,,,conceptscheme:betrouwbaarheid
+concept:D,be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.D,D,onbetrouwbaar,,,,,,,"'Onbetrouwbaar' betekent dat het object na evaluatie onbetrouwbaar is.",,,,,,conceptscheme:betrouwbaarheid,,,,,,,conceptscheme:betrouwbaarheid
+
+
+
