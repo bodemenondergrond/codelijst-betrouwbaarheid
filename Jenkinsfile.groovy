@@ -3,7 +3,7 @@ pipeline {
     agent {
         kubernetes {
             inheritFrom 'jenkins-jenkins-agent'
-            yaml podBuilder.from([maven.podSpec(21), trivy])
+            yaml podBuilder.from([maven.podSpec(21, distro = 'ubuntu'), trivy])
         }
     }
     stages {
