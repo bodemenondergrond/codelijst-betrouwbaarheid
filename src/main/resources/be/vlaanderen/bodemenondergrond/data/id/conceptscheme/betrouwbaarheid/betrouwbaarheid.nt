@@ -38,4 +38,4 @@
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/C> .
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/D> .
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid> <http://www.w3.org/2004/02/skos/core#note> "Indicatie van betrouwbaarheid."@nl .
-<https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid> <http://www.w3.org/2004/02/skos/core#prefLabel> "Codelijst betrouwbaarheid."@nl .
+<https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid> <http://www.w3.org/2004/02/skos/core#prefLabel> "Codelijst betrouwbaarheid"@nl .
