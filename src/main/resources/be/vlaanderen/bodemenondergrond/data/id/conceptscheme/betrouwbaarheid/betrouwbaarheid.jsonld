@@ -1,5 +1,8 @@
 {
     "@context": {
+        "provenance": {
+            "@id": "http://purl.org/dc/terms/provenance"
+        },
         "collections": {
             "@type": "@id",
             "@reverse": "member"
@@ -330,6 +333,29 @@
         },
         "concept": "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/",
         "collectie": "https://data.bodemenondergrond.vlaanderen.be/id/collection/betrouwbaarheid/",
+        "conceptscheme_alg": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/",
+        "dcmitype": "http://purl.org/dc/dcmitype/",
+        "gml": "http://www.opengis.net/ont/gml#",
+        "gsp": "http://www.opengis.net/ont/geosparql#",
+        "locn": "http://www.w3.org/ns/locn#",
+        "org": "http://www.w3.org/ns/org#",
+        "prov": "http://www.w3.org/ns/prov#",
+        "qb": "http://purl.org/linked-data/cube#",
+        "quantitykind": "http://qudt.org/vocab/quantitykind/",
+        "qudt": "http://qudt.org/schema/qudt/",
+        "qudt-schema": "https://qudt.org/schema/qudt/",
+        "qudt-unit": "https://qudt.org/vocab/unit/",
+        "rov": "http://www.w3.org/ns/regorg#",
+        "schema": "https://schema.org/",
+        "sdmx-attribute": "http://purl.org/linked-data/sdmx/2009/attribute#",
+        "sdmx-dimension": "http://purl.org/linked-data/sdmx/2009/dimension#",
+        "sdmx-measure": "http://purl.org/linked-data/sdmx/2009/measure#",
+        "sh": "http://www.w3.org/ns/shacl#",
+        "sosa": "http://www.w3.org/ns/sosa/",
+        "ssn": "http://www.w3.org/ns/ssn/",
+        "ssn-system": "http://www.w3.org/ns/ssn/systems/",
+        "time": "http://www.w3.org/2006/time#",
+        "unit": "http://qudt.org/vocab/unit/",
         "access_right": "http://publications.europa.eu/resource/authority/access-right/",
         "adms": "http://www.w3.org/ns/adms#",
         "assettype": "http://purl.org/adms/assettype/",

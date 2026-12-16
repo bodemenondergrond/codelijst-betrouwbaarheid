@@ -1,29 +1,32 @@
 types : betrouwbaarheid
 skos:
   rules :
-    skos_rules : /../node_modules/maven-metadata-generator-npm/src/n3/skos-rules.n3
-    dcterms_rules : /../node_modules/maven-metadata-generator-npm/src/n3/dcterms-rules.n3
+    skos_rules : /../node_modules/@milieuinfo/maven-metadata-generator-npm/src/n3/skos-rules.n3
+    dcterms_rules : /../node_modules/@milieuinfo/maven-metadata-generator-npm/src/n3/dcterms-rules.n3
   prefixes :
     concept : https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/
     collectie : https://data.bodemenondergrond.vlaanderen.be/id/collection/betrouwbaarheid/
   path: ./main/resources/be/vlaanderen/bodemenondergrond/data/id/conceptscheme/
   name: betrouwbaarheid
   turtle: .ttl
+  json: .json
   jsonld: .jsonld
   xsd: .xsd
   csv: .csv
   rdf_xml: .rdf
   xlsx: .xlsx
   nt: .nt
+  parquet: .parquet
 
 source:
   path: ./source/
-  codelijst_csv: codelijst-source.csv
+  codelijst_csv:
+    - codelijst-source.csv
   context: context.json
 dcat:
   temp_path:
-  path_catalog: /be/vlaanderen/bodemenondergrond/data/id/catalog/
-  path_dataset: /be/vlaanderen/bodemenondergrond/data/id/dataset/
+  path_catalog: be/vlaanderen/bodemenondergrond/data/id/catalog/
+  path_dataset: be/vlaanderen/bodemenondergrond/data/id/dataset/
   name: codelijst-betrouwbaarheid
   dataset_jsonld: dataset.jsonld
   dataset_turtle: dataset.ttl
@@ -37,7 +40,10 @@ ap :
   turtle: .ttl
 
 metadata :
+  start_version : 0.0.1
   sparqlservice:
+    title: "Sparql service op endpoint https://data.bodemenondergrond.vlaanderen.be/sparql"
+    description: "Een beschrijving van de sparql service, met de verschillende kenmerken."
     endpoint: https://data.bodemenondergrond.vlaanderen.be/sparql
     feature:
       - http://www.w3.org/ns/sparql-service-description#DereferencesURIs
@@ -73,37 +79,69 @@ metadata :
     dct.language : http://publications.europa.eu/resource/authority/language/NLD
     landingPage  : https://data.bodemenondergrond.vlaanderen.be/doc/catalog/codelijst.html
   catalog :
+    title: "Catalogus van datasets van codelijsten."
+    description: "Catalogus van datasets van codelijsten die onder het domein data.bodemenondergrond.vlaanderen.be gepubliceerd worden."
     uri : https://data.bodemenondergrond.vlaanderen.be/id/catalog/codelijst
     type: http://www.w3.org/ns/dcat#Catalog
   dataset :
+    provenance:
+      label: "Deze codelijst beschrijft de betrouwbaarheid van een object na evaluatie"
+    title: "Dataset van de codelijst betrouwbaarheid."
+    description: "Deze dataset bevat de codelijst betrouwbaarheid, die aangeeft hoe betrouwbaar een object is na evaluatie, zoals gebruikt binnen Databank Ondergrond Vlaanderen (DOV). De codelijst bevat 4 codes gepubliceerd als SKOS concept scheme via Linked Data."
     temporal : https://data.omgeving.vlaanderen.be/id/periodoftime/dataset_omg
     type : http://www.w3.org/ns/dcat#Dataset
   distribution :
+    parquet:
+      title: "Codelijst betrouwbaarheid, geserialiseerd als parquet-formaat."
+      description: "Codelijst betrouwbaarheid, geserialiseerd als parquet bestand."
+      mediaType: https://www.iana.org/assignments/media-types/application/vnd.apache.parquet
+      format: http://publications.europa.eu/resource/authority/file-type/PARQUET
+      type: http://www.w3.org/ns/dcat#Distribution
     xlsx:
+      title: "Codelijst betrouwbaarheid, geserialiseerd als excel-formaat."
+      description: "Codelijst betrouwbaarheid, geserialiseerd als excel bestand."
       mediaType: https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
       format: http://publications.europa.eu/resource/authority/file-type/XLSX
       type: http://www.w3.org/ns/dcat#Distribution
     csv :
+      title: "Codelijst betrouwbaarheid, geserialiseerd als csv-formaat."
+      description: "Codelijst betrouwbaarheid, geserialiseerd als csv bestand."
       mediaType : https://www.iana.org/assignments/media-types/text/csv
       format : http://publications.europa.eu/resource/authority/file-type/CSV
       type : http://www.w3.org/ns/dcat#Distribution
     nt:
+      title: "Codelijst betrouwbaarheid, geserialiseerd als n-triple-formaat."
+      description: "Codelijst betrouwbaarheid, geserialiseerd als n-triple bestand."
       mediaType: https://www.iana.org/assignments/media-types/application/n-triples
       format: http://publications.europa.eu/resource/authority/file-type/RDF_N_TRIPLES
       type: http://www.w3.org/ns/dcat#Distribution
+    json:
+      title: "Codelijst betrouwbaarheid, geserialiseerd als json-formaat."
+      description: "Codelijst betrouwbaarheid, geserialiseerd als json bestand."
+      mediaType: https://www.iana.org/assignments/media-types/application/json
+      format: http://publications.europa.eu/resource/authority/file-type/JSON
+      type: http://www.w3.org/ns/dcat#Distribution
     ttl:
+      title: "Codelijst betrouwbaarheid, geserialiseerd als turtle-formaat."
+      description: "Codelijst betrouwbaarheid, geserialiseerd als turtle bestand."
       mediaType: https://www.iana.org/assignments/media-types/text/turtle
       format: http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE
       type : http://www.w3.org/ns/dcat#Distribution
     xsd:
+      title: "Codelijst betrouwbaarheid, geserialiseerd als xsd-formaat."
+      description: "Codelijst betrouwbaarheid, geserialiseerd als xsd bestand."
       mediaType: https://www.iana.org/assignments/media-types/application/rdf+xml
       format: http://publications.europa.eu/resource/authority/file-type/RDF_XML
       type: http://www.w3.org/ns/dcat#Distribution
     jsonld:
+      title: "Codelijst betrouwbaarheid, geserialiseerd als ld+json-formaat."
+      description: "Codelijst betrouwbaarheid, geserialiseerd als json-ld bestand."
       mediaType: https://www.iana.org/assignments/media-types/application/ld+json
       format: http://publications.europa.eu/resource/authority/file-type/JSON_LD
       type : http://www.w3.org/ns/dcat#Distribution
     jar :
+      title: "Codelijst betrouwbaarheid, alle verspreidingsvormen samengevoegd in een jar-formaat."
+      description: "Codelijst betrouwbaarheid, alle verspreidingsvormen samengevoegd in een jar bestand."
       mediaType : https://www.iana.org/assignments/media-types/application/java-archive
       format : http://publications.europa.eu/resource/authority/file-type/JAR
       type :
@@ -111,6 +149,29 @@ metadata :
         - http://spdx.org/rdf/terms#Package
 
 prefixes :
+  conceptscheme_alg: https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/
+  dcmitype: http://purl.org/dc/dcmitype/
+  gml: http://www.opengis.net/ont/gml#
+  gsp: http://www.opengis.net/ont/geosparql#
+  locn: http://www.w3.org/ns/locn#
+  org: http://www.w3.org/ns/org#
+  prov: http://www.w3.org/ns/prov#
+  qb: http://purl.org/linked-data/cube#
+  quantitykind: http://qudt.org/vocab/quantitykind/
+  qudt: http://qudt.org/schema/qudt/
+  qudt-schema: https://qudt.org/schema/qudt/
+  qudt-unit: https://qudt.org/vocab/unit/
+  rov: http://www.w3.org/ns/regorg#
+  schema: https://schema.org/
+  sdmx-attribute: http://purl.org/linked-data/sdmx/2009/attribute#
+  sdmx-dimension: http://purl.org/linked-data/sdmx/2009/dimension#
+  sdmx-measure: http://purl.org/linked-data/sdmx/2009/measure#
+  sh: http://www.w3.org/ns/shacl#
+  sosa: http://www.w3.org/ns/sosa/
+  ssn: http://www.w3.org/ns/ssn/
+  ssn-system: http://www.w3.org/ns/ssn/systems/
+  time: http://www.w3.org/2006/time#
+  unit: http://qudt.org/vocab/unit/
   access_right: http://publications.europa.eu/resource/authority/access-right/
   adms: http://www.w3.org/ns/adms#
   assettype: http://purl.org/adms/assettype/

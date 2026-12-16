@@ -1,0 +1,60 @@
+[
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/A",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.A",
+        "definition": "'Goed' betekent dat het object na evaluatie betrouwbaar is.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid",
+        "notation": "A",
+        "note": "'Goed' betekent dat het object na evaluatie betrouwbaar is.",
+        "prefLabel": "goed",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/B",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.B",
+        "definition": "'Onbekend' betekent dat de betrouwbaarheid van het object niet gekend is.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid",
+        "notation": "B",
+        "note": "'Onbekend' betekent dat de betrouwbaarheid van het object niet gekend is.",
+        "prefLabel": "onbekend",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/C",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.C",
+        "definition": "'Twijfelachtig' betekent dat er nog enige onzekerheid is met betrekking tot de bruikbaarheid. Het object kan eventueel nog met de voorzichtigheid of interpretatie gebruikt worden.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid",
+        "notation": "C",
+        "note": "'Twijfelachtig' betekent dat er nog enige onzekerheid is met betrekking tot de bruikbaarheid. Het object kan eventueel nog met de voorzichtigheid of interpretatie gebruikt worden.",
+        "prefLabel": "twijfelachtig",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/D",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.betrouwbaarheid.D",
+        "definition": "'Onbetrouwbaar' betekent dat het object na evaluatie onbetrouwbaar is.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid",
+        "notation": "D",
+        "note": "'Onbetrouwbaar' betekent dat het object na evaluatie onbetrouwbaar is.",
+        "prefLabel": "onbetrouwbaar",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/betrouwbaarheid",
+        "type": "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.conceptscheme.betrouwbaarheid",
+        "definition": "Indicatie van betrouwbaarheid.",
+        "hasTopConcept": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/A",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/B",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/C",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/betrouwbaarheid/D"
+        ],
+        "note": "Indicatie van betrouwbaarheid.",
+        "prefLabel": "Codelijst betrouwbaarheid"
+    }
+]
